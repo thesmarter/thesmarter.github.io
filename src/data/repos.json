@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-23T10:00:18.637Z",
+  "generated_at": "2026-11-30T10:49:04.035Z",
   "orgs": [
     {
       "login": "thesmarter",
       "html_url": "https://github.com/thesmarter",
       "avatar_url": "https://avatars.githubusercontent.com/u/67502916?v=4",
-      "repo_count": 17
+      "repo_count": 18
     },
     {
       "login": "AdaaSystem",
@@ -526,6 +526,32 @@
       "install": null
     },
     {
+      "id": 1469274074,
+      "slug": "thesmarter-mindshield-smart-sd",
+      "org": "thesmarter",
+      "name": "mindshield.smart.sd",
+      "full_name": "thesmarter/mindshield.smart.sd",
+      "html_url": "https://github.com/thesmarter/mindshield.smart.sd",
+      "description": null,
+      "description_en": null,
+      "language": "HTML",
+      "stars": 0,
+      "forks_count": 0,
+      "open_issues": 0,
+      "topics": [],
+      "homepage": null,
+      "license": null,
+      "updated_at": "2026-11-23T20:39:05Z",
+      "pushed_at": "2026-11-23T22:07:33Z",
+      "fork": false,
+      "featured": false,
+      "featured_order": null,
+      "curated": true,
+      "category": null,
+      "domains": [],
+      "install": null
+    },
+    {
       "id": 327888810,
       "slug": "thesmarter-thesmarter-github-io",
       "org": "thesmarter",
@@ -542,7 +568,7 @@
       "homepage": null,
       "license": null,
       "updated_at": "2026-11-09T08:53:01Z",
-      "pushed_at": "2026-11-16T08:47:12Z",
+      "pushed_at": "2026-11-23T10:00:23Z",
       "fork": false,
       "featured": false,
       "featured_order": null,
@@ -700,7 +726,7 @@
       "homepage": "https://www.smart.sd/",
       "license": null,
       "updated_at": "2026-11-05T08:30:12Z",
-      "pushed_at": "2026-11-05T08:30:01Z",
+      "pushed_at": "2026-11-29T16:58:13Z",
       "fork": false,
       "featured": false,
       "featured_order": null,
