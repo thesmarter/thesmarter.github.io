@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-30T10:49:06.917Z",
+  "generated_at": "2026-12-07T10:46:38.950Z",
   "totals": {
     "releases": 32,
     "assets": 11,
-    "total_downloads": 128,
+    "total_downloads": 144,
     "repos_checked": 49,
     "repos_with_releases": 14
   },
@@ -26,7 +26,7 @@
     "thesmarter/thesmarter.github.io": {
       "releases": 2,
       "assets": 4,
-      "downloads": 60,
+      "downloads": 73,
       "latest_tag": "v1.1",
       "latest_name": "jobshub apk app",
       "latest_published_at": "2026-10-18T23:00:10Z",
@@ -116,7 +116,7 @@
     "DetaElectPro/vitel-user": {
       "releases": 4,
       "assets": 5,
-      "downloads": 53,
+      "downloads": 56,
       "latest_tag": "2.3.0",
       "latest_name": "new release v2.3.0",
       "latest_published_at": "2020-05-02T12:41:22Z",
