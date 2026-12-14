@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-07T10:46:36.203Z",
+  "generated_at": "2026-12-14T16:37:10.818Z",
   "orgs": [
     {
       "login": "thesmarter",
       "html_url": "https://github.com/thesmarter",
       "avatar_url": "https://avatars.githubusercontent.com/u/67502916?v=4",
-      "repo_count": 18
+      "repo_count": 19
     },
     {
       "login": "AdaaSystem",
@@ -31,13 +31,13 @@
       "description": null,
       "description_en": "Flutter Muslim Pro app — Azkar, Quran, prayer times and Islamic tools.",
       "language": "Dart",
-      "stars": 8,
+      "stars": 7,
       "forks_count": 1,
       "open_issues": 0,
       "topics": [],
       "homepage": null,
       "license": null,
-      "updated_at": "2026-10-15T07:55:31Z",
+      "updated_at": "2026-12-10T16:08:46Z",
       "pushed_at": "2026-10-15T07:55:26Z",
       "fork": true,
       "featured": true,
@@ -325,6 +325,32 @@
       "install": null
     },
     {
+      "id": 1496416020,
+      "slug": "thesmarter-quran-library",
+      "org": "thesmarter",
+      "name": "quran_library",
+      "full_name": "thesmarter/quran_library",
+      "html_url": "https://github.com/thesmarter/quran_library",
+      "description": "An integrated package for displaying the Holy Qur’an identical to the Medina Quran with the narration of Hafs on the authority of Asim.",
+      "description_en": null,
+      "language": null,
+      "stars": 1,
+      "forks_count": 0,
+      "open_issues": 0,
+      "topics": [],
+      "homepage": "https://pub.dev/packages/quran_library",
+      "license": "MIT",
+      "updated_at": "2026-12-14T14:06:41Z",
+      "pushed_at": "2026-12-09T06:57:59Z",
+      "fork": true,
+      "featured": false,
+      "featured_order": null,
+      "curated": true,
+      "category": null,
+      "domains": [],
+      "install": null
+    },
+    {
       "id": 1415801828,
       "slug": "adaasystem-shipping",
       "org": "AdaaSystem",
@@ -594,7 +620,7 @@
       "homepage": null,
       "license": null,
       "updated_at": "2026-11-09T08:53:01Z",
-      "pushed_at": "2026-11-30T10:49:08Z",
+      "pushed_at": "2026-12-07T10:46:40Z",
       "fork": false,
       "featured": false,
       "featured_order": null,

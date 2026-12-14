@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-07T10:46:38.950Z",
+  "generated_at": "2026-12-14T16:37:13.452Z",
   "totals": {
     "releases": 32,
     "assets": 11,
-    "total_downloads": 144,
-    "repos_checked": 49,
+    "total_downloads": 164,
+    "repos_checked": 50,
     "repos_with_releases": 14
   },
   "byOrg": {
@@ -26,7 +26,7 @@
     "thesmarter/thesmarter.github.io": {
       "releases": 2,
       "assets": 4,
-      "downloads": 73,
+      "downloads": 93,
       "latest_tag": "v1.1",
       "latest_name": "jobshub apk app",
       "latest_published_at": "2026-10-18T23:00:10Z",
