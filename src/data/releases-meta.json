@@ -1,18 +1,38 @@
 {
-  "generated_at": "2026-12-14T16:37:13.452Z",
+  "generated_at": "2026-12-21T08:07:19.165Z",
   "totals": {
-    "releases": 32,
-    "assets": 11,
-    "total_downloads": 164,
-    "repos_checked": 50,
-    "repos_with_releases": 14
+    "releases": 35,
+    "assets": 97,
+    "total_downloads": 555,
+    "repos_checked": 52,
+    "repos_with_releases": 16
   },
   "byOrg": {
-    "thesmarter": 8,
+    "thesmarter": 11,
     "AdaaSystem": 12,
     "DetaElectPro": 12
   },
   "byRepo": {
+    "thesmarter/quran_library": {
+      "releases": 2,
+      "assets": 59,
+      "downloads": 98,
+      "latest_tag": "qcf4_fonts",
+      "latest_name": "QCF4 fonts pack",
+      "latest_published_at": "2026-12-17T14:05:59Z",
+      "latest_slug": "thesmarter-quran-library-qcf4-fonts",
+      "latest_html_url": "https://github.com/thesmarter/quran_library/releases/tag/qcf4_fonts"
+    },
+    "thesmarter/rawi-db": {
+      "releases": 1,
+      "assets": 27,
+      "downloads": 254,
+      "latest_tag": "packs-v1",
+      "latest_name": "محتوى راوي الشِّعر — packs-v1",
+      "latest_published_at": "2026-12-16T12:50:13Z",
+      "latest_slug": "thesmarter-rawi-db-packs-v1",
+      "latest_html_url": "https://github.com/thesmarter/rawi-db/releases/tag/packs-v1"
+    },
     "thesmarter/mindshield.smart.sd": {
       "releases": 1,
       "assets": 1,
@@ -26,7 +46,7 @@
     "thesmarter/thesmarter.github.io": {
       "releases": 2,
       "assets": 4,
-      "downloads": 93,
+      "downloads": 132,
       "latest_tag": "v1.1",
       "latest_name": "jobshub apk app",
       "latest_published_at": "2026-10-18T23:00:10Z",
@@ -155,11 +175,11 @@
     }
   },
   "latest": {
-    "slug": "thesmarter-mindshield-smart-sd-v1",
-    "full_name": "thesmarter/mindshield.smart.sd",
-    "tag_name": "v1",
-    "name": "v1",
-    "html_url": "https://github.com/thesmarter/mindshield.smart.sd/releases/tag/v1",
-    "published_at": "2026-11-23T22:07:34Z"
+    "slug": "thesmarter-quran-library-qcf4-fonts",
+    "full_name": "thesmarter/quran_library",
+    "tag_name": "qcf4_fonts",
+    "name": "QCF4 fonts pack",
+    "html_url": "https://github.com/thesmarter/quran_library/releases/tag/qcf4_fonts",
+    "published_at": "2026-12-17T14:05:59Z"
   }
 }

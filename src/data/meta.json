@@ -1,24 +1,24 @@
 {
   "totals": {
     "orgs": 3,
-    "projects": 50,
+    "projects": 52,
     "featured": 8,
-    "curated": 45,
+    "curated": 47,
     "stars": 29
   },
   "byOrg": {
-    "thesmarter": 19,
+    "thesmarter": 21,
     "DetaElectPro": 21,
     "AdaaSystem": 10
   },
   "byLang": {
-    "Dart": 1,
+    "Dart": 2,
     "PHP": 12,
     "TypeScript": 6,
     "Other": 15,
     "JavaScript": 5,
     "Ruby": 1,
-    "HTML": 6,
+    "HTML": 7,
     "Astro": 1,
     "Java": 2,
     "CSS": 1
